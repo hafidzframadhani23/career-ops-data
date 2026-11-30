@@ -37,7 +37,7 @@ set_text(P[11],"PT. Lancarjaya Mandiri Abadi – Infrastructure Engineer (Contra
 set_text(P[12],"Nusaraya Project 1A, Haul Road Construction (87 km), East Kalimantan\tJune 2026 – Present")
 set_bullets(P[13:18],c['lj'])
 set_text(P[18],"PT. Andromega Buana Abadi – Site Engineer (Full-Time)")
-set_text(P[19],"Yonif TP 806 Merauke & Yonif TP 801 Sorong Project, Ministry of Defence RI\tAugust 2025 – June 2026")
+set_text(P[19],"Yonif TP 806 Merauke & Yonif TP 801 Sorong Project, Ministry of Defence RI\tJuly 2025 – June 2026")
 set_bullets(P[20:25],c['ab'])
 set_text(P[25],"PT. Istana Kreasi Indah Cipta – Estimator (Full-Time)\tNovember 2024 – July 2025")
 set_bullets(P[26:30],c['ik'])

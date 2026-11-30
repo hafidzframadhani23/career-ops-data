@@ -27,7 +27,7 @@ Juni 2026 - Sekarang
 ### PT. Andromega Buana Abadi -- Merauke & Sorong, Papua
 
 **Site Engineer (Full-Time)**
-Agustus 2025 - Juni 2026
+Juli 2025 - Juni 2026
 
 *Proyek Yonif TP 806 Merauke & Yonif TP 801 Sorong, Kementerian Pertahanan RI*
 
