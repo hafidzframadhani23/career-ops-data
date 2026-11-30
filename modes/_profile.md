@@ -83,3 +83,9 @@ Based in Pringsewu, Lampung. Preferred regions: **Java, Sumatra, Bali, NTB (Nusa
 ## Gambit Playbook
 
 Not used for now. Create-a-role pitches rarely fit staff-level civil roles; prefer posted openings.
+
+## Document File Naming (user preference, 2026-11-30)
+
+- CV: `CV_<Nama Lengkap>_<Posisi>.pdf` → e.g. `CV_Hafidz Fadhilah Ramadhani_Site Engineer.pdf`
+- Cover letter: `Surat Lamaran_<Nama Lengkap>_<Posisi>_<Perusahaan>.pdf` → e.g. `Surat Lamaran_Hafidz Fadhilah Ramadhani_Site Engineer_PT Multi Welindo.pdf`
+- Use spaces (not underscores) inside the name, position and company parts. Deliver PDF only unless asked for Word.
