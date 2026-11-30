@@ -80,7 +80,7 @@ d.save(f"{OUT}/{spec['cv_name']}.docx")
 
 # ---------------- Cover letter ----------------
 d=docx.Document(f"{FMT}/cl.docx"); T=d.tables[0]; L=spec['cl']
-cell=T.cell(0,1); set_text(cell.paragraphs[0],"24 November 2026")
+cell=T.cell(0,1); set_text(cell.paragraphs[0],L.get("date","24 November 2026"))
 set_text(T.cell(2,0).paragraphs[0],"To:")
 set_text(T.cell(3,0).paragraphs[0],L['to1'])
 set_text(T.cell(4,0).paragraphs[0],L['to2'])
