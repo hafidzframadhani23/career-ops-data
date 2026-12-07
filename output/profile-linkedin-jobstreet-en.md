@@ -1,6 +1,6 @@
 # LinkedIn & Jobstreet profile copy (English)
 
-Source: cv.md (updated 30 Nov 2026: PT Andromega Buana Abadi = July 2025 – June 2026).
+Source: cv.md (updated 7 Dec 2026: Site Engineer employer corrected to PT Karyaghoni Prima Lestari, July 2025 – June 2026; SPK/opname and site facility bullets added).
 Copy each block into the matching field. Character limits noted where the site has one.
 
 ---
@@ -52,9 +52,10 @@ Project: Nusaraya Project 1A, Haul Road Construction (87 km)
 - Write method statements for structural works, from procurement and mobilisation to finishing, with JHSEA and IBPR.
 - Calculate concrete, formwork and rebar quantities and compile material, equipment and labour requirements.
 - Inspect work on site, track progress and write technical justifications for site issues that the Engineering Manager and Owner use to make decisions.
+- Prepare working drawings and project administration for the site facility buildings: mess, site office, WTP, solar house, workshop, genset house and other utilities.
 
 ### Site Engineer
-**PT Andromega Buana Abadi** · Full-time
+**PT Karyaghoni Prima Lestari** · Full-time
 July 2025 – June 2026 · Merauke & Sorong, Papua, Indonesia
 Project: Yonif TP 806 Merauke & Yonif TP 801 Sorong, Ministry of Defence
 
@@ -63,6 +64,7 @@ Project: Yonif TP 806 Merauke & Yonif TP 801 Sorong, Ministry of Defence
 - Prepared the cost budget (RAP) and S-curve used to control cost and progress.
 - Planned manpower, material logistics and procurement to keep supply steady at remote sites.
 - Coordinated with the supervision consultant, subcontractors, the Army (TNI) and government agencies to resolve technical and operational issues.
+- Issued work orders (SPK) to foremen and measured their completed work (opname) as the basis for progress and wage payments.
 
 ### Estimator
 **PT Istana Kreasi Indah Cipta** · Full-time

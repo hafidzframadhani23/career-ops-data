@@ -22,9 +22,10 @@ Juni 2026 - Sekarang
 - Menyusun Bar Bending Schedule (BBS) dan mengurangi waste potongan tulangan dengan merencanakan panjang potongan melalui pemodelan BIM 3D sebelum fabrikasi.
 - Menyusun Work Method Statement (WMS) pekerjaan struktur, mulai dari pengadaan, mobilisasi, pekerjaan utama, hingga sundries & finishing, lengkap dengan JHSEA dan IBPR agar bahaya dan pengendaliannya ditetapkan sebelum pekerjaan dimulai.
 - Menghitung back-up quantity beton, bekisting & tulangan, serta merekap kebutuhan material, alat, dan sumber daya kerja.
+- Menyiapkan gambar kerja dan administrasi proyek untuk bangunan site facility: mess, site office, WTP, rumah solar, workshop, rumah genset, dan utilitas lainnya.
 - Melakukan inspeksi lapangan dan monitoring progres, serta menyusun justifikasi teknis atas masalah di lapangan sebagai dasar keputusan Engineer Manager dan Owner.
 
-### PT. Andromega Buana Abadi -- Merauke & Sorong, Papua
+### PT. Karyaghoni Prima Lestari -- Merauke & Sorong, Papua
 
 **Site Engineer (Full-Time)**
 Juli 2025 - Juni 2026
@@ -36,6 +37,7 @@ Juli 2025 - Juni 2026
 - Menyusun RAP dan Kurva S sebagai acuan pengendalian biaya dan progres pekerjaan.
 - Mengatur manpower serta menyusun strategi logistik dan pengadaan material agar pasokan tetap terjaga di lokasi terpencil.
 - Berkoordinasi dengan konsultan pengawas, subkontraktor, TNI, dan instansi pemerintah dalam menyelesaikan kendala teknis dan operasional.
+- Membuat SPK mandor dan melakukan opname pekerjaan mandor sebagai dasar pembayaran progres dan upah.
 
 ### PT. Istana Kreasi Indah Cipta -- Proyek Pemprov DKI Jakarta
 
