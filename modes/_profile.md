@@ -24,8 +24,8 @@ Civil engineering roles in Indonesia, at contractors, consultants and owners (go
 | If the role is... | Emphasize about you... | Proof point sources |
 |-------------------|------------------------|---------------------|
 | Estimator | Independent RAB/BOQ/quantity take-off and AHSP for Pemprov DKI Jakarta projects, used by the owner as tender reference; RAP/RAB/BOQ training | cv.md (PT. Istana Kreasi Indah Cipta) |
-| Quantity Surveyor | Back-up quantity for concrete, formwork and rebar; BBS; RAP + Kurva S for cost/progress control; volume checks against contract as owner's site supervisor | cv.md (Lancarjaya, Andromega, Istana Kreasi) |
-| Site Engineer | Led Yonif TP construction in Merauke & Sorong with limited access/logistics; shop drawing verification; manpower and material logistics; coordination with MK, subcon, TNI, government | cv.md (PT. Andromega Buana Abadi) |
+| Quantity Surveyor | Back-up quantity for concrete, formwork and rebar; BBS; RAP + Kurva S for cost/progress control; volume checks against contract as owner's site supervisor | cv.md (Lancarjaya, Karyaghoni, Istana Kreasi) |
+| Site Engineer | Led Yonif TP construction in Merauke & Sorong with limited access/logistics; shop drawing verification; manpower and material logistics; coordination with MK, subcon, TNI, government | cv.md (PT. Karyaghoni Prima Lestari) |
 | Infrastructure Engineer | 87 km mining haul road: DED review and shop drawings for Box Underpass and 45 m bridge on steel pipe piles; BBS with BIM 3D; WMS with JHSEA & IBPR; technical justifications | cv.md (PT. Lancarjaya Mandiri Abadi) |
 | Drafter | AutoCAD, Revit (Ars/Str/MEP), InfraWorks; jetty extension modelled in Revit with working drawings and details; Revit for Infrastructure training | cv.md (Projects, Courses) |
 
